@@ -64,7 +64,7 @@ numpy==1.25.1
 onnxruntime==1.15.1
 openai==0.27.8
 openapi-schema-pydantic==1.2.4
-orjson==3.9.2
+orjson==3.13.0
 overrides==7.3.1
 packaging==23.1
 pandas==2.0.3
