@@ -74,7 +74,7 @@ Pillow==10.0.0
 posthog==3.0.1
 protobuf==4.23.4
 pulsar-client==3.2.0
-pydantic==1.9.0
+pydantic==1.10.13
 pydantic_core==2.1.2
 pydub==0.25.1
 Pygments==2.15.1
